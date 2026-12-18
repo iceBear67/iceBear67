@@ -14,6 +14,8 @@ Chinese & English OK. 你好呀！
 Telegram: [@ib67_pm_bot](https://t.me/ib67_pm_bot) (Chat via Channel "Direct Message")  
 EMail: `icebear67 \at sfclub \dot cc` (which I check infrequently, nearly once a week?)
 
+sending generated texts(especially, ai.) will result in block.
+
 ### stats
 
 ![counter](https://count.getloli.com/get/@iceBear67?theme=moebooru)  
